@@ -1,0 +1,267 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|c:\\users\\hp\\desktop\\studentadminportal.api\\studentadminportal.api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|solutionrelative:studentadminportal.api\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|c:\\users\\hp\\desktop\\studentadminportal.api\\studentadminportal.api\\dtos\\studentcreatedto.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|solutionrelative:studentadminportal.api\\dtos\\studentcreatedto.cs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|c:\\users\\hp\\desktop\\studentadminportal.api\\studentadminportal.api\\repository\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|solutionrelative:studentadminportal.api\\repository\\studentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|c:\\users\\hp\\desktop\\studentadminportal.api\\studentadminportal.api\\model\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|solutionrelative:studentadminportal.api\\model\\gender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|c:\\users\\hp\\desktop\\studentadminportal.api\\studentadminportal.api\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|solutionrelative:studentadminportal.api\\model\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|c:\\users\\hp\\desktop\\studentadminportal.api\\studentadminportal.api\\model\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|solutionrelative:studentadminportal.api\\model\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|c:\\users\\hp\\desktop\\studentadminportal.api\\studentadminportal.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|solutionrelative:studentadminportal.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|c:\\users\\hp\\desktop\\studentadminportal.api\\studentadminportal.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|solutionrelative:studentadminportal.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|c:\\users\\hp\\desktop\\studentadminportal.api\\studentadminportal.api\\dtos\\addressdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|solutionrelative:studentadminportal.api\\dtos\\addressdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|c:\\users\\hp\\desktop\\studentadminportal.api\\studentadminportal.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|solutionrelative:studentadminportal.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|c:\\users\\hp\\desktop\\studentadminportal.api\\studentadminportal.api\\repository\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|solutionrelative:studentadminportal.api\\repository\\istudentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|c:\\users\\hp\\desktop\\studentadminportal.api\\studentadminportal.api\\dtos\\studentupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|solutionrelative:studentadminportal.api\\dtos\\studentupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|c:\\users\\hp\\desktop\\studentadminportal.api\\studentadminportal.api\\studentadminportal.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8DD29C5F-A9A7-7CE7-A7EC-0D757E07C624}|StudentAdminPortal.API\\StudentAdminPortal.API.csproj|solutionrelative:studentadminportal.api\\studentadminportal.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{e8034f19-ab72-4f06-83fd-f6832b41aa63}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StudentCreateDto.cs.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\DTOs\\StudentCreateDto.cs.cs",
+              "RelativeDocumentMoniker": "StudentAdminPortal.API\\DTOs\\StudentCreateDto.cs.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\DTOs\\StudentCreateDto.cs.cs",
+              "RelativeToolTip": "StudentAdminPortal.API\\DTOs\\StudentCreateDto.cs.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:38:45.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "StudentAdminPortal.API\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "StudentAdminPortal.API\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwCcAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:04:51.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\Repository\\StudentRepository.cs",
+              "RelativeDocumentMoniker": "StudentAdminPortal.API\\Repository\\StudentRepository.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\Repository\\StudentRepository.cs",
+              "RelativeToolTip": "StudentAdminPortal.API\\Repository\\StudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T21:12:32.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Gender.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\Model\\Gender.cs",
+              "RelativeDocumentMoniker": "StudentAdminPortal.API\\Model\\Gender.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\Model\\Gender.cs",
+              "RelativeToolTip": "StudentAdminPortal.API\\Model\\Gender.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T19:55:26.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\Model\\Student.cs",
+              "RelativeDocumentMoniker": "StudentAdminPortal.API\\Model\\Student.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\Model\\Student.cs",
+              "RelativeToolTip": "StudentAdminPortal.API\\Model\\Student.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAewBQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T19:55:35.12Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\Model\\Address.cs",
+              "RelativeDocumentMoniker": "StudentAdminPortal.API\\Model\\Address.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\Model\\Address.cs",
+              "RelativeToolTip": "StudentAdminPortal.API\\Model\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T20:03:37.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\Program.cs",
+              "RelativeDocumentMoniker": "StudentAdminPortal.API\\Program.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\Program.cs",
+              "RelativeToolTip": "StudentAdminPortal.API\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T20:26:46.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "StudentAdminPortal.API\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "StudentAdminPortal.API\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T20:10:19.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AddressDto.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\DTOs\\AddressDto.cs",
+              "RelativeDocumentMoniker": "StudentAdminPortal.API\\DTOs\\AddressDto.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\DTOs\\AddressDto.cs",
+              "RelativeToolTip": "StudentAdminPortal.API\\DTOs\\AddressDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:39:02.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\appsettings.json",
+              "RelativeDocumentMoniker": "StudentAdminPortal.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\appsettings.json",
+              "RelativeToolTip": "StudentAdminPortal.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-04T20:24:04.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IStudentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\Repository\\IStudentRepository.cs",
+              "RelativeDocumentMoniker": "StudentAdminPortal.API\\Repository\\IStudentRepository.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\Repository\\IStudentRepository.cs",
+              "RelativeToolTip": "StudentAdminPortal.API\\Repository\\IStudentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T20:51:56.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StudentUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\DTOs\\StudentUpdateDto.cs",
+              "RelativeDocumentMoniker": "StudentAdminPortal.API\\DTOs\\StudentUpdateDto.cs",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\DTOs\\StudentUpdateDto.cs",
+              "RelativeToolTip": "StudentAdminPortal.API\\DTOs\\StudentUpdateDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-04T22:39:21.685Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StudentAdminPortal.API.csproj",
+              "DocumentMoniker": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\StudentAdminPortal.API.csproj",
+              "RelativeDocumentMoniker": "StudentAdminPortal.API\\StudentAdminPortal.API.csproj",
+              "ToolTip": "C:\\Users\\hp\\Desktop\\StudentAdminPortal.API\\StudentAdminPortal.API\\StudentAdminPortal.API.csproj",
+              "RelativeToolTip": "StudentAdminPortal.API\\StudentAdminPortal.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-04T20:17:56.987Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
